@@ -1,8 +1,8 @@
 {
     "cash": 100000,
     "shares": 0,
-    "currentPrice": 397.5,
-    "previousClose": 365.0,
+    "currentPrice": 396.75,
+    "previousClose": 397.5,
     "avgCost": 0,
     "totalCost": 0,
     "trades": [],
